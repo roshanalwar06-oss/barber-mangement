@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Barber Pro | Services</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <i class="bi bi-scissors"></i>
+            </div>
+
+            <div>
+                <h2>BARBER</h2>
+                <span>PRO</span>
+            </div>
+
+        </div>
+
+
+        <nav class="navigation">
+
+            <p class="nav-title">MAIN MENU</p>
+
+            <a href="index.html" class="nav-link">
+                <i class="bi bi-grid-1x2-fill"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="customers.html" class="nav-link">
+                <i class="bi bi-people"></i>
+                <span>Customers</span>
+            </a>
+
+            <a href="barbers.html" class="nav-link">
+                <i class="bi bi-person-badge"></i>
+                <span>Barbers</span>
+            </a>
+
+            <a href="appointments.html" class="nav-link">
+                <i class="bi bi-calendar3"></i>
+                <span>Appointments</span>
+            </a>
+
+
+            <p class="nav-title">MANAGEMENT</p>
+
+            <a href="services.html" class="nav-link active">
+                <i class="bi bi-scissors"></i>
+                <span>Services</span>
+            </a>
+
+            <a href="payments.html" class="nav-link">
+                <i class="bi bi-credit-card"></i>
+                <span>Payments</span>
+            </a>
+
+            <a href="reports.html" class="nav-link">
+                <i class="bi bi-bar-chart"></i>
+                <span>Reports</span>
+            </a>
+
+
+            <p class="nav-title">SYSTEM</p>
+
+            <a href="settings.html" class="nav-link">
+                <i class="bi bi-gear"></i>
+                <span>Settings</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="upgrade-card">
+
+                <i class="bi bi-stars"></i>
+
+                <h4>BARBER PRO</h4>
+
+                <p>Premium management tools.</p>
+
+                <button>Explore</button>
+
+            </div>
+
+
+            <div class="sidebar-user">
+
+                <div class="avatar">AR</div>
+
+                <div>
+                    <strong>Admin</strong>
+                    <small>Administrator</small>
+                </div>
+
+                <i class="bi bi-three-dots"></i>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="bi bi-list"></i>
+            </button>
+
+
+            <div class="search-box">
+
+                <i class="bi bi-search"></i>
+
+                <input
+                    type="text"
+                    id="serviceSearch"
+                    placeholder="Search services..."
+                >
+
+                <span>⌘ K</span>
+
+            </div>
+
+
+            <div class="topbar-right">
+
+                <button class="icon-btn">
+
+                    <i class="bi bi-moon"></i>
+
+                </button>
+
+
+                <button class="icon-btn notification">
+
+                    <i class="bi bi-bell"></i>
+
+                    <span></span>
+
+                </button>
+
+
+                <div class="profile">
+
+                    <div class="avatar">AR</div>
+
+                    <div class="profile-info">
+
+                        <strong>Admin</strong>
+
+                        <small>Manager</small>
+
+                    </div>
+
+                    <i class="bi bi-chevron-down"></i>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- SERVICES -->
+
+        <section class="dashboard">
+
+
+            <div class="page-heading">
+
+                <div>
+
+                    <p class="eyebrow">
+                        SERVICE MANAGEMENT
+                    </p>
+
+                    <h1>Services</h1>
+
+                    <p class="welcome-text">
+                        Manage your barber shop services, pricing and availability.
+                    </p>
+
+                </div>
+
+
+                <button
+                    class="primary-btn"
+                    id="addServiceBtn"
+                >
+
+                    <i class="bi bi-plus-lg"></i>
+
+                    Add Service
+
+                </button>
+
+            </div>
+
+
+
+            <!-- STATISTICS -->
+
+            <div class="stats-grid">
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon">
+                            <i class="bi bi-scissors"></i>
+                        </div>
+
+                        <span class="growth positive">
+                            Active
+                        </span>
+
+                    </div>
+
+                    <p>Total Services</p>
+
+                    <h2 id="totalServices">12</h2>
+
+                    <span class="stat-footer">
+                        Services in your catalog
+                    </span>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon">
+                            <i class="bi bi-calendar-check"></i>
+                        </div>
+
+                        <span class="growth positive">
+                            +12.4%
+                        </span>
+
+                    </div>
+
+                    <p>Total Bookings</p>
+
+                    <h2>1,246</h2>
+
+                    <span class="stat-footer">
+                        This month
+                    </span>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon">
+                            <i class="bi bi-currency-rupee"></i>
+                        </div>
+
+                        <span class="growth positive">
+                            +15.8%
+                        </span>
+
+                    </div>
+
+                    <p>Service Revenue</p>
+
+                    <h2>₹3.84L</h2>
+
+                    <span class="stat-footer">
+                        This month's revenue
+                    </span>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon">
+                            <i class="bi bi-star"></i>
+                        </div>
+
+                        <span class="growth neutral">
+                            4.8
+                        </span>
+
+                    </div>
+
+                    <p>Average Rating</p>
+
+                    <h2>4.8</h2>
+
+                    <span class="stat-footer">
+                        Customer satisfaction
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- SERVICE CATEGORIES -->
+
+            <div class="service-category-bar">
+
+                <button
+                    class="service-category active"
+                    data-category="all"
+                >
+                    All Services
+                </button>
+
+                <button
+                    class="service-category"
+                    data-category="haircut"
+                >
+                    Haircuts
+                </button>
+
+                <button
+                    class="service-category"
+                    data-category="beard"
+                >
+                    Beard
+                </button>
+
+                <button
+                    class="service-category"
+                    data-category="styling"
+                >
+                    Styling
+                </button>
+
+                <button
+                    class="service-category"
+                    data-category="package"
+                >
+                    Packages
+                </button>
+
+            </div>
+
+
+
+            <!-- SERVICES GRID -->
+
+            <div
+                class="services-grid"
+                id="servicesGrid"
+            >
+
+
+                <!-- SERVICE 1 -->
+
+                <div
+                    class="service-card"
+                    data-category="haircut"
+                >
+
+                    <div class="service-card-top">
+
+                        <div class="service-big-icon">
+                            <i class="bi bi-scissors"></i>
+                        </div>
+
+                        <button class="service-menu">
+                            <i class="bi bi-three-dots"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="service-card-content">
+
+                        <span class="service-tag">
+                            HAIRCUT
+                        </span>
+
+                        <h3>
+                            Classic Haircut
+                        </h3>
+
+                        <p>
+                            Traditional haircut with professional finishing.
+                        </p>
+
+                    </div>
+
+
+                    <div class="service-meta">
+
+                        <div>
+
+                            <span>Price</span>
+
+                            <strong>
+                                ₹350
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>Duration</span>
+
+                            <strong>
+                                30 min
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="service-footer">
+
+                        <span class="service-status active">
+                            <i class="bi bi-circle-fill"></i>
+                            Active
+                        </span>
+
+                        <span class="booking-count">
+                            184 bookings
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SERVICE 2 -->
+
+                <div
+                    class="service-card"
+                    data-category="beard"
+                >
+
+                    <div class="service-card-top">
+
+                        <div class="service-big-icon">
+                            <i class="bi bi-person"></i>
+                        </div>
+
+                        <button class="service-menu">
+                            <i class="bi bi-three-dots"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="service-card-content">
+
+                        <span class="service-tag">
+                            BEARD
+                        </span>
+
+                        <h3>
+                            Beard Trim
+                        </h3>
+
+                        <p>
+                            Precision beard shaping and professional trimming.
+                        </p>
+
+                    </div>
+
+
+                    <div class="service-meta">
+
+                        <div>
+
+                            <span>Price</span>
+
+                            <strong>
+                                ₹250
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>Duration</span>
+
+                            <strong>
+                                20 min
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="service-footer">
+
+                        <span class="service-status active">
+                            <i class="bi bi-circle-fill"></i>
+                            Active
+                        </span>
+
+                        <span class="booking-count">
+                            142 bookings
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SERVICE 3 -->
+
+                <div
+                    class="service-card"
+                    data-category="package"
+                >
+
+                    <div class="service-card-top">
+
+                        <div class="service-big-icon featured-icon">
+                            <i class="bi bi-stars"></i>
+                        </div>
+
+                        <button class="service-menu">
+                            <i class="bi bi-three-dots"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="service-card-content">
+
+                        <span class="service-tag">
+                            PACKAGE
+                        </span>
+
+                        <h3>
+                            Haircut + Beard
+                        </h3>
+
+                        <p>
+                            Complete haircut and beard grooming package.
+                        </p>
+
+                    </div>
+
+
+                    <div class="service-meta">
+
+                        <div>
+
+                            <span>Price</span>
+
+                            <strong>
+                                ₹550
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>Duration</span>
+
+                            <strong>
+                                50 min
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="service-footer">
+
+                        <span class="service-status active">
+                            <i class="bi bi-circle-fill"></i>
+                            Active
+                        </span>
+
+                        <span class="booking-count">
+                            142 bookings
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SERVICE 4 -->
+
+                <div
+                    class="service-card"
+                    data-category="styling"
+                >
+
+                    <div class="service-card-top">
+
+                        <div class="service-big-icon">
+                            <i class="bi bi-stars"></i>
+                        </div>
+
+                        <button class="service-menu">
+                            <i class="bi bi-three-dots"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="service-card-content">
+
+                        <span class="service-tag">
+                            STYLING
+                        </span>
+
+                        <h3>
+                            Premium Styling
+                        </h3>
+
+                        <p>
+                            Personalized styling with premium products.
+                        </p>
+
+                    </div>
+
+
+                    <div class="service-meta">
+
+                        <div>
+
+                            <span>Price</span>
+
+                            <strong>
+                                ₹750
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>Duration</span>
+
+                            <strong>
+                                60 min
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="service-footer">
+
+                        <span class="service-status active">
+                            <i class="bi bi-circle-fill"></i>
+                            Active
+                        </span>
+
+                        <span class="booking-count">
+                            98 bookings
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SERVICE 5 -->
+
+                <div
+                    class="service-card"
+                    data-category="haircut"
+                >
+
+                    <div class="service-card-top">
+
+                        <div class="service-big-icon">
+                            <i class="bi bi-lightning"></i>
+                        </div>
+
+                        <button class="service-menu">
+                            <i class="bi bi-three-dots"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="service-card-content">
+
+                        <span class="service-tag">
+                            HAIRCUT
+                        </span>
+
+                        <h3>
+                            Fade Haircut
+                        </h3>
+
+                        <p>
+                            Modern fade with detailed blending and finishing.
+                        </p>
+
+                    </div>
+
+
+                    <div class="service-meta">
+
+                        <div>
+
+                            <span>Price</span>
+
+                            <strong>
+                                ₹450
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>Duration</span>
+
+                            <strong>
+                                40 min
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="service-footer">
+
+                        <span class="service-status active">
+                            <i class="bi bi-circle-fill"></i>
+                            Active
+                        </span>
+
+                        <span class="booking-count">
+                            127 bookings
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SERVICE 6 -->
+
+                <div
+                    class="service-card"
+                    data-category="beard"
+                >
+
+                    <div class="service-card-top">
+
+                        <div class="service-big-icon">
+                            <i class="bi bi-person-bounding-box"></i>
+                        </div>
+
+                        <button class="service-menu">
+                            <i class="bi bi-three-dots"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="service-card-content">
+
+                        <span class="service-tag">
+                            BEARD
+                        </span>
+
+                        <h3>
+                            Royal Beard
+                        </h3>
+
+                        <p>
+                            Luxury beard treatment with hot towel finish.
+                        </p>
+
+                    </div>
+
+
+                    <div class="service-meta">
+
+                        <div>
+
+                            <span>Price</span>
+
+                            <strong>
+                                ₹450
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>Duration</span>
+
+                            <strong>
+                                35 min
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="service-footer">
+
+                        <span class="service-status active">
+                            <i class="bi bi-circle-fill"></i>
+                            Active
+                        </span>
+
+                        <span class="booking-count">
+                            86 bookings
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SERVICE 7 -->
+
+                <div
+                    class="service-card"
+                    data-category="styling"
+                >
+
+                    <div class="service-card-top">
+
+                        <div class="service-big-icon">
+                            <i class="bi bi-wind"></i>
+                        </div>
+
+                        <button class="service-menu">
+                            <i class="bi bi-three-dots"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="service-card-content">
+
+                        <span class="service-tag">
+                            STYLING
+                        </span>
+
+                        <h3>
+                            Hair Wash & Style
+                        </h3>
+
+                        <p>
+                            Hair wash followed by professional styling.
+                        </p>
+
+                    </div>
+
+
+                    <div class="service-meta">
+
+                        <div>
+
+                            <span>Price</span>
+
+                            <strong>
+                                ₹300
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>Duration</span>
+
+                            <strong>
+                                30 min
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="service-footer">
+
+                        <span class="service-status active">
+                            <i class="bi bi-circle-fill"></i>
+                            Active
+                        </span>
+
+                        <span class="booking-count">
+                            72 bookings
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SERVICE 8 -->
+
+                <div
+                    class="service-card"
+                    data-category="package"
+                >
+
+                    <div class="service-card-top">
+
+                        <div class="service-big-icon featured-icon">
+                            <i class="bi bi-gem"></i>
+                        </div>
+
+                        <button class="service-menu">
+                            <i class="bi bi-three-dots"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="service-card-content">
+
+                        <span class="service-tag">
+                            PACKAGE
+                        </span>
+
+                        <h3>
+                            Royal Grooming
+                        </h3>
+
+                        <p>
+                            Complete premium grooming experience.
+                        </p>
+
+                    </div>
+
+
+                    <div class="service-meta">
+
+                        <div>
+
+                            <span>Price</span>
+
+                            <strong>
+                                ₹1,200
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>Duration</span>
+
+                            <strong>
+                                90 min
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="service-footer">
+
+                        <span class="service-status active">
+                            <i class="bi bi-circle-fill"></i>
+                            Active
+                        </span>
+
+                        <span class="booking-count">
+                            54 bookings
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <footer>
+
+            <span>
+                © 2026 Barber Pro. All rights reserved.
+            </span>
+
+            <span>
+                Made for modern barbershops.
+            </span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+
+<!-- ADD SERVICE MODAL -->
+
+<div
+    class="modal-overlay"
+    id="serviceModal"
+>
+
+    <div class="modal">
+
+
+        <div class="modal-header">
+
+            <div>
+
+                <p class="eyebrow">
+                    SERVICE MANAGEMENT
+                </p>
+
+                <h2>
+                    Add New Service
+                </h2>
+
+            </div>
+
+
+            <button
+                class="modal-close"
+                id="closeServiceModal"
+            >
+
+                <i class="bi bi-x-lg"></i>
+
+            </button>
+
+        </div>
+
+
+
+        <form id="serviceForm">
+
+
+            <div class="form-grid">
+
+
+                <div class="form-group">
+
+                    <label>
+                        Service Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="serviceName"
+                        placeholder="Example: Premium Haircut"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label>
+                        Price
+                    </label>
+
+                    <input
+                        type="number"
+                        id="servicePrice"
+                        placeholder="₹ 500"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label>
+                        Category
+                    </label>
+
+                    <select id="serviceCategory">
+
+                        <option value="haircut">
+                            Haircut
+                        </option>
+
+                        <option value="beard">
+                            Beard
+                        </option>
+
+                        <option value="styling">
+                            Styling
+                        </option>
+
+                        <option value="package">
+                            Package
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label>
+                        Duration
+                    </label>
+
+                    <select id="serviceDuration">
+
+                        <option>
+                            20 min
+                        </option>
+
+                        <option>
+                            30 min
+                        </option>
+
+                        <option>
+                            40 min
+                        </option>
+
+                        <option>
+                            50 min
+                        </option>
+
+                        <option>
+                            60 min
+                        </option>
+
+                        <option>
+                            90 min
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <div class="form-group full">
+
+                    <label>
+                        Description
+                    </label>
+
+                    <input
+                        type="text"
+                        id="serviceDescription"
+                        placeholder="Short description of the service"
+                    >
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="modal-actions">
+
+                <button
+                    type="button"
+                    class="outline-btn"
+                    id="cancelService"
+                >
+                    Cancel
+                </button>
+
+
+                <button
+                    type="submit"
+                    class="primary-btn"
+                >
+
+                    <i class="bi bi-check-lg"></i>
+
+                    Add Service
+
+                </button>
+
+            </div>
+
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+<script src="js/app.js"></script>
+<script src="js/services.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barber Pro | Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="bi bi-scissors"></i>
+                </div>
+                <div>
+                    <h2>BARBER</h2>
+                    <span>PRO</span>
+                </div>
+            </div>
+
+            <nav class="navigation">
+
+                <p class="nav-title">MAIN MENU</p>
+
+                <a href="index.html" class="nav-link active">
+                    <i class="bi bi-grid-1x2-fill"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="customers.html" class="nav-link">
+                    <i class="bi bi-people"></i>
+                    <span>Customers</span>
+                </a>
+
+                <a href="barbers.html" class="nav-link">
+                    <i class="bi bi-person-badge"></i>
+                    <span>Barbers</span>
+                </a>
+
+                <a href="appointments.html" class="nav-link">
+                    <i class="bi bi-calendar3"></i>
+                    <span>Appointments</span>
+                </a>
+
+                <p class="nav-title">MANAGEMENT</p>
+
+                <a href="services.html" class="nav-link">
+                    <i class="bi bi-scissors"></i>
+                    <span>Services</span>
+                </a>
+
+                <a href="payments.html" class="nav-link">
+                    <i class="bi bi-credit-card"></i>
+                    <span>Payments</span>
+                </a>
+
+                <a href="reports.html" class="nav-link">
+                    <i class="bi bi-bar-chart"></i>
+                    <span>Reports</span>
+                </a>
+
+                <p class="nav-title">SYSTEM</p>
+
+                <a href="settings.html" class="nav-link">
+                    <i class="bi bi-gear"></i>
+                    <span>Settings</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="upgrade-card">
+                    <i class="bi bi-stars"></i>
+                    <h4>BARBER PRO</h4>
+                    <p>Premium management tools.</p>
+                    <button>Explore</button>
+                </div>
+
+                <div class="sidebar-user">
+                    <div class="avatar">AR</div>
+                    <div>
+                        <strong>Admin</strong>
+                        <small>Administrator</small>
+                    </div>
+                    <i class="bi bi-three-dots"></i>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- Main -->
+        <main class="main-content">
+
+            <!-- Topbar -->
+            <header class="topbar">
+
+                <button class="menu-btn" id="menuBtn">
+                    <i class="bi bi-list"></i>
+                </button>
+
+                <div class="search-box">
+                    <i class="bi bi-search"></i>
+                    <input type="text" placeholder="Search anything...">
+                    <span>⌘ K</span>
+                </div>
+
+                <div class="topbar-right">
+
+                    <button class="icon-btn">
+                        <i class="bi bi-moon"></i>
+                    </button>
+
+                    <button class="icon-btn notification">
+                        <i class="bi bi-bell"></i>
+                        <span></span>
+                    </button>
+
+                    <div class="profile">
+                        <div class="avatar">AR</div>
+                        <div class="profile-info">
+                            <strong>Admin</strong>
+                            <small>Manager</small>
+                        </div>
+                        <i class="bi bi-chevron-down"></i>
+                    </div>
+
+                </div>
+
+            </header>
+
+            <!-- Dashboard -->
+            <section class="dashboard">
+
+                <div class="welcome">
+                    <div>
+                        <p class="eyebrow">MONDAY, AUGUST 31, 2026</p>
+                        <h1>Good Morning, <span>Admin</span> 👋</h1>
+                        <p class="welcome-text">
+                            Here's what's happening at your barber shop today.
+                        </p>
+                    </div>
+
+                    <button class="primary-btn">
+                        <i class="bi bi-plus-lg"></i>
+                        New Appointment
+                    </button>
+                </div>
+
+                <!-- Stats -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-top">
+                            <div class="stat-icon">
+                                <i class="bi bi-people"></i>
+                            </div>
+                            <span class="growth positive">
+                                <i class="bi bi-arrow-up"></i> 12.5%
+                            </span>
+                        </div>
+
+                        <p>Total Customers</p>
+                        <h2>1,284</h2>
+                        <span class="stat-footer">Compared to last month</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-top">
+                            <div class="stat-icon">
+                                <i class="bi bi-calendar-check"></i>
+                            </div>
+                            <span class="growth positive">
+                                <i class="bi bi-arrow-up"></i> 8.2%
+                            </span>
+                        </div>
+
+                        <p>Today's Bookings</p>
+                        <h2>24</h2>
+                        <span class="stat-footer">6 appointments remaining</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-top">
+                            <div class="stat-icon">
+                                <i class="bi bi-cash-stack"></i>
+                            </div>
+                            <span class="growth positive">
+                                <i class="bi bi-arrow-up"></i> 15.8%
+                            </span>
+                        </div>
+
+                        <p>Today's Revenue</p>
+                        <h2>₹18,500</h2>
+                        <span class="stat-footer">Compared to yesterday</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-top">
+                            <div class="stat-icon">
+                                <i class="bi bi-person-check"></i>
+                            </div>
+                            <span class="growth neutral">Today</span>
+                        </div>
+
+                        <p>Active Barbers</p>
+                        <h2>06</h2>
+                        <span class="stat-footer">All barbers are available</span>
+                    </div>
+
+                </div>
+
+                <!-- Charts / appointments -->
+                <div class="dashboard-grid">
+
+                    <div class="panel revenue-panel">
+
+                        <div class="panel-header">
+                            <div>
+                                <h3>Revenue Overview</h3>
+                                <p>Monthly revenue performance</p>
+                            </div>
+
+                            <select id="revenueFilter">
+                                <option>Last 7 Months</option>
+                                <option>Last 30 Days</option>
+                                <option>This Year</option>
+                            </select>
+                        </div>
+
+                        <div class="revenue-summary">
+                            <strong>₹1,48,650</strong>
+                            <span class="growth positive">
+                                <i class="bi bi-arrow-up"></i> 18.4%
+                            </span>
+                        </div>
+
+                        <div class="chart">
+                            <div class="chart-y">
+                                <span>30K</span>
+                                <span>20K</span>
+                                <span>10K</span>
+                                <span>0</span>
+                            </div>
+
+                            <div class="chart-area">
+                                <div class="grid-line"></div>
+                                <div class="grid-line"></div>
+                                <div class="grid-line"></div>
+                                <div class="grid-line"></div>
+
+                                <svg viewBox="0 0 700 250" preserveAspectRatio="none">
+                                    <defs>
+                                        <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0%" stop-opacity=".25"/>
+                                            <stop offset="100%" stop-opacity="0"/>
+                                        </linearGradient>
+                                    </defs>
+
+                                    <path
+                                        class="chart-fill"
+                                        d="M0,190 C70,170 80,130 150,150 C220,170 240,100 300,120 C360,140 390,70 450,95 C520,125 550,45 610,70 C650,80 670,35 700,45 L700,250 L0,250 Z">
+                                    </path>
+
+                                    <path
+                                        class="chart-line"
+                                        d="M0,190 C70,170 80,130 150,150 C220,170 240,100 300,120 C360,140 390,70 450,95 C520,125 550,45 610,70 C650,80 670,35 700,45">
+                                    </path>
+
+                                    <circle cx="700" cy="45" r="5"></circle>
+                                </svg>
+
+                                <div class="chart-months">
+                                    <span>Feb</span>
+                                    <span>Mar</span>
+                                    <span>Apr</span>
+                                    <span>May</span>
+                                    <span>Jun</span>
+                                    <span>Jul</span>
+                                    <span>Aug</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Appointments -->
+                    <div class="panel appointments-panel">
+
+                        <div class="panel-header">
+                            <div>
+                                <h3>Today's Appointments</h3>
+                                <p>Monday, August 31</p>
+                            </div>
+
+                            <a href="appointments.html" class="view-link">
+                                View All
+                            </a>
+                        </div>
+
+                        <div class="appointment-list">
+
+                            <div class="appointment">
+                                <div class="time">
+                                    <strong>09:30</strong>
+                                    <span>AM</span>
+                                </div>
+
+                                <div class="appointment-avatar">RK</div>
+
+                                <div class="appointment-info">
+                                    <strong>Rahul Kumar</strong>
+                                    <span>Haircut + Beard</span>
+                                </div>
+
+                                <div class="appointment-status completed">
+                                    Completed
+                                </div>
+                            </div>
+
+                            <div class="appointment">
+                                <div class="time">
+                                    <strong>11:00</strong>
+                                    <span>AM</span>
+                                </div>
+
+                                <div class="appointment-avatar">AS</div>
+
+                                <div class="appointment-info">
+                                    <strong>Arjun Singh</strong>
+                                    <span>Premium Haircut</span>
+                                </div>
+
+                                <div class="appointment-status ongoing">
+                                    Ongoing
+                                </div>
+                            </div>
+
+                            <div class="appointment">
+                                <div class="time">
+                                    <strong>12:30</strong>
+                                    <span>PM</span>
+                                </div>
+
+                                <div class="appointment-avatar">KM</div>
+
+                                <div class="appointment-info">
+                                    <strong>Karthik M.</strong>
+                                    <span>Hair Styling</span>
+                                </div>
+
+                                <div class="appointment-status upcoming">
+                                    Upcoming
+                                </div>
+                            </div>
+
+                            <div class="appointment">
+                                <div class="time">
+                                    <strong>02:00</strong>
+                                    <span>PM</span>
+                                </div>
+
+                                <div class="appointment-avatar">VN</div>
+
+                                <div class="appointment-info">
+                                    <strong>Vijay Nair</strong>
+                                    <span>Beard Trim</span>
+                                </div>
+
+                                <div class="appointment-status upcoming">
+                                    Upcoming
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Bottom section -->
+                <div class="bottom-grid">
+
+                    <!-- Popular services -->
+                    <div class="panel">
+
+                        <div class="panel-header">
+                            <div>
+                                <h3>Popular Services</h3>
+                                <p>Most booked this month</p>
+                            </div>
+
+                            <a href="services.html" class="view-link">Manage</a>
+                        </div>
+
+                        <div class="service-list">
+
+                            <div class="service-item">
+                                <div class="service-number">01</div>
+
+                                <div class="service-icon">
+                                    <i class="bi bi-scissors"></i>
+                                </div>
+
+                                <div class="service-details">
+                                    <strong>Classic Haircut</strong>
+                                    <span>184 bookings</span>
+                                </div>
+
+                                <strong class="service-price">₹350</strong>
+                            </div>
+
+                            <div class="service-item">
+                                <div class="service-number">02</div>
+
+                                <div class="service-icon">
+                                    <i class="bi bi-person"></i>
+                                </div>
+
+                                <div class="service-details">
+                                    <strong>Haircut + Beard</strong>
+                                    <span>142 bookings</span>
+                                </div>
+
+                                <strong class="service-price">₹550</strong>
+                            </div>
+
+                            <div class="service-item">
+                                <div class="service-number">03</div>
+
+                                <div class="service-icon">
+                                    <i class="bi bi-stars"></i>
+                                </div>
+
+                                <div class="service-details">
+                                    <strong>Premium Styling</strong>
+                                    <span>98 bookings</span>
+                                </div>
+
+                                <strong class="service-price">₹750</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Top barbers -->
+                    <div class="panel">
+
+                        <div class="panel-header">
+                            <div>
+                                <h3>Top Barbers</h3>
+                                <p>Performance this month</p>
+                            </div>
+
+                            <a href="barbers.html" class="view-link">View All</a>
+                        </div>
+
+                        <div class="barber-list">
+
+                            <div class="barber-item">
+                                <div class="barber-avatar">RK</div>
+
+                                <div class="barber-info">
+                                    <strong>Rahul Kumar</strong>
+                                    <span>Senior Barber</span>
+                                </div>
+
+                                <div class="barber-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    4.9
+                                </div>
+                            </div>
+
+                            <div class="barber-item">
+                                <div class="barber-avatar">AS</div>
+
+                                <div class="barber-info">
+                                    <strong>Arjun Singh</strong>
+                                    <span>Master Barber</span>
+                                </div>
+
+                                <div class="barber-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    4.8
+                                </div>
+                            </div>
+
+                            <div class="barber-item">
+                                <div class="barber-avatar">VK</div>
+
+                                <div class="barber-info">
+                                    <strong>Vikram Kumar</strong>
+                                    <span>Barber</span>
+                                </div>
+
+                                <div class="barber-rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    4.7
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <footer>
+                <span>© 2026 Barber Pro. All rights reserved.</span>
+                <span>Made for modern barbershops.</span>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="js/app.js"></script>
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>

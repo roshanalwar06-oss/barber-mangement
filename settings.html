@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Barber Pro | Settings</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <i class="bi bi-scissors"></i>
+            </div>
+
+            <div>
+                <h2>BARBER</h2>
+                <span>PRO</span>
+            </div>
+
+        </div>
+
+
+        <nav class="navigation">
+
+            <p class="nav-title">MAIN MENU</p>
+
+            <a href="index.html" class="nav-link">
+                <i class="bi bi-grid-1x2-fill"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="customers.html" class="nav-link">
+                <i class="bi bi-people"></i>
+                <span>Customers</span>
+            </a>
+
+            <a href="barbers.html" class="nav-link">
+                <i class="bi bi-person-badge"></i>
+                <span>Barbers</span>
+            </a>
+
+            <a href="appointments.html" class="nav-link">
+                <i class="bi bi-calendar3"></i>
+                <span>Appointments</span>
+            </a>
+
+
+            <p class="nav-title">MANAGEMENT</p>
+
+            <a href="services.html" class="nav-link">
+                <i class="bi bi-scissors"></i>
+                <span>Services</span>
+            </a>
+
+            <a href="payments.html" class="nav-link">
+                <i class="bi bi-credit-card"></i>
+                <span>Payments</span>
+            </a>
+
+            <a href="reports.html" class="nav-link">
+                <i class="bi bi-bar-chart"></i>
+                <span>Reports</span>
+            </a>
+
+
+            <p class="nav-title">SYSTEM</p>
+
+            <a href="settings.html" class="nav-link active">
+                <i class="bi bi-gear"></i>
+                <span>Settings</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="upgrade-card">
+
+                <i class="bi bi-stars"></i>
+
+                <h4>BARBER PRO</h4>
+
+                <p>Premium management tools.</p>
+
+                <button>Explore</button>
+
+            </div>
+
+
+            <div class="sidebar-user">
+
+                <div class="avatar">AR</div>
+
+                <div>
+                    <strong>Admin</strong>
+                    <small>Administrator</small>
+                </div>
+
+                <i class="bi bi-three-dots"></i>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="bi bi-list"></i>
+            </button>
+
+
+            <div class="search-box">
+
+                <i class="bi bi-search"></i>
+
+                <input
+                    type="text"
+                    id="settingsSearch"
+                    placeholder="Search settings..."
+                >
+
+                <span>⌘ K</span>
+
+            </div>
+
+
+            <div class="topbar-right">
+
+                <button class="icon-btn">
+                    <i class="bi bi-moon"></i>
+                </button>
+
+                <button class="icon-btn notification">
+
+                    <i class="bi bi-bell"></i>
+
+                    <span></span>
+
+                </button>
+
+
+                <div class="profile">
+
+                    <div class="avatar">AR</div>
+
+                    <div class="profile-info">
+
+                        <strong>Admin</strong>
+                        <small>Manager</small>
+
+                    </div>
+
+                    <i class="bi bi-chevron-down"></i>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- SETTINGS -->
+
+        <section class="dashboard">
+
+
+            <div class="page-heading">
+
+                <div>
+
+                    <p class="eyebrow">
+                        SYSTEM CONFIGURATION
+                    </p>
+
+                    <h1>Settings</h1>
+
+                    <p class="welcome-text">
+                        Manage your shop preferences and account settings.
+                    </p>
+
+                </div>
+
+
+                <button
+                    class="primary-btn"
+                    id="saveSettings"
+                >
+
+                    <i class="bi bi-check-lg"></i>
+
+                    Save Changes
+
+                </button>
+
+            </div>
+
+
+
+            <div class="settings-layout">
+
+
+                <!-- SETTINGS NAVIGATION -->
+
+                <div class="panel settings-menu-panel">
+
+                    <div class="settings-menu">
+
+                        <button class="settings-tab active"
+                                data-section="shop">
+
+                            <i class="bi bi-shop"></i>
+
+                            <div>
+                                <strong>Shop Information</strong>
+                                <span>Business details</span>
+                            </div>
+
+                        </button>
+
+
+                        <button class="settings-tab"
+                                data-section="profile">
+
+                            <i class="bi bi-person"></i>
+
+                            <div>
+                                <strong>Admin Profile</strong>
+                                <span>Account information</span>
+                            </div>
+
+                        </button>
+
+
+                        <button class="settings-tab"
+                                data-section="hours">
+
+                            <i class="bi bi-clock"></i>
+
+                            <div>
+                                <strong>Business Hours</strong>
+                                <span>Opening schedule</span>
+                            </div>
+
+                        </button>
+
+
+                        <button class="settings-tab"
+                                data-section="notifications">
+
+                            <i class="bi bi-bell"></i>
+
+                            <div>
+                                <strong>Notifications</strong>
+                                <span>Alerts and reminders</span>
+                            </div>
+
+                        </button>
+
+
+                        <button class="settings-tab"
+                                data-section="payments">
+
+                            <i class="bi bi-credit-card"></i>
+
+                            <div>
+                                <strong>Payments</strong>
+                                <span>Payment preferences</span>
+                            </div>
+
+                        </button>
+
+
+                        <button class="settings-tab"
+                                data-section="security">
+
+                            <i class="bi bi-shield-lock"></i>
+
+                            <div>
+                                <strong>Security</strong>
+                                <span>Password and access</span>
+                            </div>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SETTINGS CONTENT -->
+
+                <div class="settings-content">
+
+
+                    <!-- SHOP INFORMATION -->
+
+                    <div class="panel settings-section active"
+                         data-content="shop">
+
+                        <div class="settings-section-header">
+
+                            <div>
+
+                                <p class="eyebrow">
+                                    BUSINESS
+                                </p>
+
+                                <h3>
+                                    Shop Information
+                                </h3>
+
+                                <p>
+                                    Update your barber shop's basic information.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="settings-form-grid">
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    Shop Name
+                                </label>
+
+                                <input
+                                    type="text"
+                                    value="Barber Pro"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    Phone Number
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    value="+91 98765 43210"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    Email Address
+                                </label>
+
+                                <input
+                                    type="email"
+                                    value="hello@barberpro.com"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    Website
+                                </label>
+
+                                <input
+                                    type="text"
+                                    value="www.barberpro.com"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group full">
+
+                                <label>
+                                    Shop Address
+                                </label>
+
+                                <input
+                                    type="text"
+                                    value="24 MG Road, Bengaluru, Karnataka"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    City
+                                </label>
+
+                                <input
+                                    type="text"
+                                    value="Bengaluru"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    Currency
+                                </label>
+
+                                <select>
+
+                                    <option selected>
+                                        Indian Rupee (₹)
+                                    </option>
+
+                                    <option>
+                                        US Dollar ($)
+                                    </option>
+
+                                    <option>
+                                        Euro (€)
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- PROFILE -->
+
+                    <div class="panel settings-section"
+                         data-content="profile">
+
+                        <div class="settings-section-header">
+
+                            <div>
+
+                                <p class="eyebrow">
+                                    ACCOUNT
+                                </p>
+
+                                <h3>
+                                    Admin Profile
+                                </h3>
+
+                                <p>
+                                    Manage your administrator account details.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="profile-settings">
+
+                            <div class="settings-avatar">
+                                AR
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Admin
+                                </strong>
+
+                                <p>
+                                    Administrator
+                                </p>
+
+                                <button class="outline-btn">
+                                    Change Avatar
+                                </button>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="settings-form-grid">
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    First Name
+                                </label>
+
+                                <input
+                                    type="text"
+                                    value="Admin"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    Last Name
+                                </label>
+
+                                <input
+                                    type="text"
+                                    value="Manager"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    Email
+                                </label>
+
+                                <input
+                                    type="email"
+                                    value="admin@barberpro.com"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    Phone
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    value="+91 98765 43210"
+                                >
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- BUSINESS HOURS -->
+
+                    <div class="panel settings-section"
+                         data-content="hours">
+
+                        <div class="settings-section-header">
+
+                            <div>
+
+                                <p class="eyebrow">
+                                    SCHEDULE
+                                </p>
+
+                                <h3>
+                                    Business Hours
+                                </h3>
+
+                                <p>
+                                    Set your shop's weekly operating hours.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="business-hours">
+
+
+                            <div class="hours-row">
+
+                                <strong>Monday</strong>
+
+                                <input type="time" value="09:00">
+
+                                <span>to</span>
+
+                                <input type="time" value="21:00">
+
+                                <label class="switch">
+
+                                    <input type="checkbox" checked>
+
+                                    <span></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="hours-row">
+
+                                <strong>Tuesday</strong>
+
+                                <input type="time" value="09:00">
+
+                                <span>to</span>
+
+                                <input type="time" value="21:00">
+
+                                <label class="switch">
+
+                                    <input type="checkbox" checked>
+
+                                    <span></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="hours-row">
+
+                                <strong>Wednesday</strong>
+
+                                <input type="time" value="09:00">
+
+                                <span>to</span>
+
+                                <input type="time" value="21:00">
+
+                                <label class="switch">
+
+                                    <input type="checkbox" checked>
+
+                                    <span></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="hours-row">
+
+                                <strong>Thursday</strong>
+
+                                <input type="time" value="09:00">
+
+                                <span>to</span>
+
+                                <input type="time" value="21:00">
+
+                                <label class="switch">
+
+                                    <input type="checkbox" checked>
+
+                                    <span></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="hours-row">
+
+                                <strong>Friday</strong>
+
+                                <input type="time" value="09:00">
+
+                                <span>to</span>
+
+                                <input type="time" value="21:00">
+
+                                <label class="switch">
+
+                                    <input type="checkbox" checked>
+
+                                    <span></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="hours-row">
+
+                                <strong>Saturday</strong>
+
+                                <input type="time" value="09:00">
+
+                                <span>to</span>
+
+                                <input type="time" value="22:00">
+
+                                <label class="switch">
+
+                                    <input type="checkbox" checked>
+
+                                    <span></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="hours-row closed-day">
+
+                                <strong>Sunday</strong>
+
+                                <span class="closed-label">
+                                    Closed
+                                </span>
+
+                                <label class="switch">
+
+                                    <input type="checkbox">
+
+                                    <span></span>
+
+                                </label>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- NOTIFICATIONS -->
+
+                    <div class="panel settings-section"
+                         data-content="notifications">
+
+                        <div class="settings-section-header">
+
+                            <div>
+
+                                <p class="eyebrow">
+                                    ALERTS
+                                </p>
+
+                                <h3>
+                                    Notifications
+                                </h3>
+
+                                <p>
+                                    Control how Barber Pro sends notifications.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="preference-list">
+
+
+                            <div class="preference-row">
+
+                                <div>
+
+                                    <strong>
+                                        New Appointment
+                                    </strong>
+
+                                    <span>
+                                        Get notified when a new appointment is booked.
+                                    </span>
+
+                                </div>
+
+                                <label class="switch">
+
+                                    <input type="checkbox" checked>
+
+                                    <span></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="preference-row">
+
+                                <div>
+
+                                    <strong>
+                                        Appointment Reminder
+                                    </strong>
+
+                                    <span>
+                                        Receive reminders before upcoming appointments.
+                                    </span>
+
+                                </div>
+
+                                <label class="switch">
+
+                                    <input type="checkbox" checked>
+
+                                    <span></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="preference-row">
+
+                                <div>
+
+                                    <strong>
+                                        Payment Notifications
+                                    </strong>
+
+                                    <span>
+                                        Get notified when a payment is completed.
+                                    </span>
+
+                                </div>
+
+                                <label class="switch">
+
+                                    <input type="checkbox" checked>
+
+                                    <span></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="preference-row">
+
+                                <div>
+
+                                    <strong>
+                                        Daily Summary
+                                    </strong>
+
+                                    <span>
+                                        Receive a daily summary of shop activity.
+                                    </span>
+
+                                </div>
+
+                                <label class="switch">
+
+                                    <input type="checkbox" checked>
+
+                                    <span></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="preference-row">
+
+                                <div>
+
+                                    <strong>
+                                        Marketing Updates
+                                    </strong>
+
+                                    <span>
+                                        Receive product updates and promotional emails.
+                                    </span>
+
+                                </div>
+
+                                <label class="switch">
+
+                                    <input type="checkbox">
+
+                                    <span></span>
+
+                                </label>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- PAYMENTS -->
+
+                    <div class="panel settings-section"
+                         data-content="payments">
+
+                        <div class="settings-section-header">
+
+                            <div>
+
+                                <p class="eyebrow">
+                                    FINANCE
+                                </p>
+
+                                <h3>
+                                    Payment Preferences
+                                </h3>
+
+                                <p>
+                                    Configure accepted payment methods.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="preference-list">
+
+
+                            <div class="preference-row">
+
+                                <div>
+
+                                    <strong>
+                                        Cash Payments
+                                    </strong>
+
+                                    <span>
+                                        Accept cash payments at the shop.
+                                    </span>
+
+                                </div>
+
+                                <label class="switch">
+
+                                    <input type="checkbox" checked>
+
+                                    <span></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="preference-row">
+
+                                <div>
+
+                                    <strong>
+                                        UPI Payments
+                                    </strong>
+
+                                    <span>
+                                        Accept UPI payments from customers.
+                                    </span>
+
+                                </div>
+
+                                <label class="switch">
+
+                                    <input type="checkbox" checked>
+
+                                    <span></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="preference-row">
+
+                                <div>
+
+                                    <strong>
+                                        Card Payments
+                                    </strong>
+
+                                    <span>
+                                        Accept debit and credit card payments.
+                                    </span>
+
+                                </div>
+
+                                <label class="switch">
+
+                                    <input type="checkbox" checked>
+
+                                    <span></span>
+
+                                </label>
+
+                            </div>
+
+
+                            <div class="settings-form-grid single-setting">
+
+                                <div class="form-group">
+
+                                    <label>
+                                        Default Tax Rate
+                                    </label>
+
+                                    <input
+                                        type="number"
+                                        value="5"
+                                    >
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- SECURITY -->
+
+                    <div class="panel settings-section"
+                         data-content="security">
+
+                        <div class="settings-section-header">
+
+                            <div>
+
+                                <p class="eyebrow">
+                                    SECURITY
+                                </p>
+
+                                <h3>
+                                    Security Settings
+                                </h3>
+
+                                <p>
+                                    Keep your administrator account secure.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="settings-form-grid">
+
+
+                            <div class="form-group full">
+
+                                <label>
+                                    Current Password
+                                </label>
+
+                                <input
+                                    type="password"
+                                    placeholder="Enter current password"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    New Password
+                                </label>
+
+                                <input
+                                    type="password"
+                                    placeholder="Enter new password"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    Confirm Password
+                                </label>
+
+                                <input
+                                    type="password"
+                                    placeholder="Confirm new password"
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="security-status">
+
+                            <i class="bi bi-shield-check"></i>
+
+                            <div>
+
+                                <strong>
+                                    Your account is secure
+                                </strong>
+
+                                <span>
+                                    Last security review: Today
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <footer>
+
+            <span>
+                © 2026 Barber Pro. All rights reserved.
+            </span>
+
+            <span>
+                Made for modern barbershops.
+            </span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+
+<script src="js/app.js"></script>
+<script src="js/settings.js"></script>
+
+</body>
+</html>

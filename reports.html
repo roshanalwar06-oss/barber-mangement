@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Barber Pro | Reports</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <i class="bi bi-scissors"></i>
+            </div>
+
+            <div>
+                <h2>BARBER</h2>
+                <span>PRO</span>
+            </div>
+
+        </div>
+
+
+        <nav class="navigation">
+
+            <p class="nav-title">MAIN MENU</p>
+
+            <a href="index.html" class="nav-link">
+                <i class="bi bi-grid-1x2-fill"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="customers.html" class="nav-link">
+                <i class="bi bi-people"></i>
+                <span>Customers</span>
+            </a>
+
+            <a href="barbers.html" class="nav-link">
+                <i class="bi bi-person-badge"></i>
+                <span>Barbers</span>
+            </a>
+
+            <a href="appointments.html" class="nav-link">
+                <i class="bi bi-calendar3"></i>
+                <span>Appointments</span>
+            </a>
+
+
+            <p class="nav-title">MANAGEMENT</p>
+
+            <a href="services.html" class="nav-link">
+                <i class="bi bi-scissors"></i>
+                <span>Services</span>
+            </a>
+
+            <a href="payments.html" class="nav-link">
+                <i class="bi bi-credit-card"></i>
+                <span>Payments</span>
+            </a>
+
+            <a href="reports.html" class="nav-link active">
+                <i class="bi bi-bar-chart"></i>
+                <span>Reports</span>
+            </a>
+
+
+            <p class="nav-title">SYSTEM</p>
+
+            <a href="settings.html" class="nav-link">
+                <i class="bi bi-gear"></i>
+                <span>Settings</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="upgrade-card">
+
+                <i class="bi bi-stars"></i>
+
+                <h4>BARBER PRO</h4>
+
+                <p>Premium management tools.</p>
+
+                <button>Explore</button>
+
+            </div>
+
+
+            <div class="sidebar-user">
+
+                <div class="avatar">AR</div>
+
+                <div>
+                    <strong>Admin</strong>
+                    <small>Administrator</small>
+                </div>
+
+                <i class="bi bi-three-dots"></i>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="bi bi-list"></i>
+            </button>
+
+
+            <div class="search-box">
+
+                <i class="bi bi-search"></i>
+
+                <input
+                    type="text"
+                    id="reportSearch"
+                    placeholder="Search reports..."
+                >
+
+                <span>⌘ K</span>
+
+            </div>
+
+
+            <div class="topbar-right">
+
+                <button class="icon-btn">
+                    <i class="bi bi-moon"></i>
+                </button>
+
+                <button class="icon-btn notification">
+
+                    <i class="bi bi-bell"></i>
+
+                    <span></span>
+
+                </button>
+
+
+                <div class="profile">
+
+                    <div class="avatar">AR</div>
+
+                    <div class="profile-info">
+
+                        <strong>Admin</strong>
+                        <small>Manager</small>
+
+                    </div>
+
+                    <i class="bi bi-chevron-down"></i>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- REPORTS -->
+
+        <section class="dashboard">
+
+
+            <div class="page-heading">
+
+                <div>
+
+                    <p class="eyebrow">
+                        BUSINESS ANALYTICS
+                    </p>
+
+                    <h1>Reports</h1>
+
+                    <p class="welcome-text">
+                        Understand your shop performance and business growth.
+                    </p>
+
+                </div>
+
+
+                <div class="report-actions">
+
+                    <select id="reportPeriod">
+
+                        <option value="month">
+                            This Month
+                        </option>
+
+                        <option value="week">
+                            This Week
+                        </option>
+
+                        <option value="year">
+                            This Year
+                        </option>
+
+                    </select>
+
+
+                    <button
+                        class="primary-btn"
+                        id="exportReport"
+                    >
+
+                        <i class="bi bi-download"></i>
+
+                        Export Report
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- STATISTICS -->
+
+            <div class="stats-grid">
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon">
+                            <i class="bi bi-currency-rupee"></i>
+                        </div>
+
+                        <span class="growth positive">
+                            +18.6%
+                        </span>
+
+                    </div>
+
+                    <p>Total Revenue</p>
+
+                    <h2>₹3.84L</h2>
+
+                    <span class="stat-footer">
+                        Compared to last month
+                    </span>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon">
+                            <i class="bi bi-calendar-check"></i>
+                        </div>
+
+                        <span class="growth positive">
+                            +12.4%
+                        </span>
+
+                    </div>
+
+                    <p>Total Bookings</p>
+
+                    <h2>1,246</h2>
+
+                    <span class="stat-footer">
+                        This month's appointments
+                    </span>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon">
+                            <i class="bi bi-people"></i>
+                        </div>
+
+                        <span class="growth positive">
+                            +9.8%
+                        </span>
+
+                    </div>
+
+                    <p>Customers Served</p>
+
+                    <h2>892</h2>
+
+                    <span class="stat-footer">
+                        Unique customers
+                    </span>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon">
+                            <i class="bi bi-receipt"></i>
+                        </div>
+
+                        <span class="growth positive">
+                            +5.2%
+                        </span>
+
+                    </div>
+
+                    <p>Average Ticket</p>
+
+                    <h2>₹520</h2>
+
+                    <span class="stat-footer">
+                        Revenue per booking
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- REVENUE CHART -->
+
+            <div class="panel report-chart-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <h3>
+                            Revenue Overview
+                        </h3>
+
+                        <p>
+                            Monthly revenue performance
+                        </p>
+
+                    </div>
+
+
+                    <div class="chart-total">
+
+                        <strong>
+                            ₹3,84,650
+                        </strong>
+
+                        <span>
+                            Total revenue
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="revenue-chart">
+
+                    <div class="chart-y-axis">
+
+                        <span>₹80K</span>
+                        <span>₹60K</span>
+                        <span>₹40K</span>
+                        <span>₹20K</span>
+                        <span>₹0</span>
+
+                    </div>
+
+
+                    <div class="chart-area">
+
+                        <div class="chart-grid-lines">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+
+                        <svg
+                            class="revenue-svg"
+                            viewBox="0 0 900 250"
+                            preserveAspectRatio="none"
+                        >
+
+                            <defs>
+
+                                <linearGradient
+                                    id="revenueGradient"
+                                    x1="0"
+                                    x2="0"
+                                    y1="0"
+                                    y2="1"
+                                >
+
+                                    <stop
+                                        offset="0%"
+                                        stop-opacity=".28"
+                                    />
+
+                                    <stop
+                                        offset="100%"
+                                        stop-opacity="0"
+                                    />
+
+                                </linearGradient>
+
+                            </defs>
+
+
+                            <path
+                                class="chart-fill"
+                                d="M0,190
+                                   L75,165
+                                   L150,175
+                                   L225,135
+                                   L300,145
+                                   L375,110
+                                   L450,125
+                                   L525,92
+                                   L600,105
+                                   L675,70
+                                   L750,82
+                                   L825,50
+                                   L900,60
+                                   L900,250
+                                   L0,250 Z"
+                            />
+
+
+                            <path
+                                class="chart-line"
+                                d="M0,190
+                                   L75,165
+                                   L150,175
+                                   L225,135
+                                   L300,145
+                                   L375,110
+                                   L450,125
+                                   L525,92
+                                   L600,105
+                                   L675,70
+                                   L750,82
+                                   L825,50
+                                   L900,60"
+                            />
+
+
+                            <circle cx="825" cy="50" r="5"></circle>
+
+                        </svg>
+
+
+                        <div class="chart-x-axis">
+
+                            <span>Aug 1</span>
+                            <span>Aug 5</span>
+                            <span>Aug 10</span>
+                            <span>Aug 15</span>
+                            <span>Aug 20</span>
+                            <span>Aug 25</span>
+                            <span>Aug 31</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- REPORT GRID -->
+
+            <div class="reports-grid">
+
+
+                <!-- POPULAR SERVICES -->
+
+                <div class="panel">
+
+                    <div class="panel-header">
+
+                        <div>
+
+                            <h3>
+                                Popular Services
+                            </h3>
+
+                            <p>
+                                Most booked services
+                            </p>
+
+                        </div>
+
+                        <i class="bi bi-three-dots"></i>
+
+                    </div>
+
+
+                    <div class="service-report-list">
+
+
+                        <div class="service-report-item">
+
+                            <div class="report-rank">
+                                01
+                            </div>
+
+                            <div class="report-service-info">
+
+                                <strong>
+                                    Haircut + Beard
+                                </strong>
+
+                                <span>
+                                    342 bookings
+                                </span>
+
+                            </div>
+
+                            <div class="report-service-value">
+
+                                <strong>
+                                    ₹1.88L
+                                </strong>
+
+                                <span>
+                                    49%
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="service-report-item">
+
+                            <div class="report-rank">
+                                02
+                            </div>
+
+                            <div class="report-service-info">
+
+                                <strong>
+                                    Classic Haircut
+                                </strong>
+
+                                <span>
+                                    286 bookings
+                                </span>
+
+                            </div>
+
+                            <div class="report-service-value">
+
+                                <strong>
+                                    ₹1.00L
+                                </strong>
+
+                                <span>
+                                    26%
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="service-report-item">
+
+                            <div class="report-rank">
+                                03
+                            </div>
+
+                            <div class="report-service-info">
+
+                                <strong>
+                                    Premium Styling
+                                </strong>
+
+                                <span>
+                                    198 bookings
+                                </span>
+
+                            </div>
+
+                            <div class="report-service-value">
+
+                                <strong>
+                                    ₹1.48L
+                                </strong>
+
+                                <span>
+                                    18%
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="service-report-item">
+
+                            <div class="report-rank">
+                                04
+                            </div>
+
+                            <div class="report-service-info">
+
+                                <strong>
+                                    Beard Trim
+                                </strong>
+
+                                <span>
+                                    156 bookings
+                                </span>
+
+                            </div>
+
+                            <div class="report-service-value">
+
+                                <strong>
+                                    ₹39K
+                                </strong>
+
+                                <span>
+                                    10%
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- BARBER PERFORMANCE -->
+
+                <div class="panel">
+
+                    <div class="panel-header">
+
+                        <div>
+
+                            <h3>
+                                Barber Performance
+                            </h3>
+
+                            <p>
+                                Top performing team members
+                            </p>
+
+                        </div>
+
+                        <i class="bi bi-three-dots"></i>
+
+                    </div>
+
+
+                    <div class="barber-performance-list">
+
+
+                        <div class="performance-item">
+
+                            <div class="performance-avatar">
+                                RK
+                            </div>
+
+                            <div class="performance-info">
+
+                                <strong>
+                                    Rahul Kumar
+                                </strong>
+
+                                <span>
+                                    184 bookings
+                                </span>
+
+                                <div class="performance-progress">
+
+                                    <span style="width: 92%;"></span>
+
+                                </div>
+
+                            </div>
+
+                            <strong class="performance-value">
+                                ₹68K
+                            </strong>
+
+                        </div>
+
+
+
+                        <div class="performance-item">
+
+                            <div class="performance-avatar">
+                                RS
+                            </div>
+
+                            <div class="performance-info">
+
+                                <strong>
+                                    Ravi Sharma
+                                </strong>
+
+                                <span>
+                                    167 bookings
+                                </span>
+
+                                <div class="performance-progress">
+
+                                    <span style="width: 84%;"></span>
+
+                                </div>
+
+                            </div>
+
+                            <strong class="performance-value">
+                                ₹63K
+                            </strong>
+
+                        </div>
+
+
+
+                        <div class="performance-item">
+
+                            <div class="performance-avatar">
+                                AS
+                            </div>
+
+                            <div class="performance-info">
+
+                                <strong>
+                                    Arjun Singh
+                                </strong>
+
+                                <span>
+                                    156 bookings
+                                </span>
+
+                                <div class="performance-progress">
+
+                                    <span style="width: 78%;"></span>
+
+                                </div>
+
+                            </div>
+
+                            <strong class="performance-value">
+                                ₹59K
+                            </strong>
+
+                        </div>
+
+
+
+                        <div class="performance-item">
+
+                            <div class="performance-avatar">
+                                VK
+                            </div>
+
+                            <div class="performance-info">
+
+                                <strong>
+                                    Vikram Kumar
+                                </strong>
+
+                                <span>
+                                    142 bookings
+                                </span>
+
+                                <div class="performance-progress">
+
+                                    <span style="width: 71%;"></span>
+
+                                </div>
+
+                            </div>
+
+                            <strong class="performance-value">
+                                ₹52K
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CUSTOMER INSIGHTS -->
+
+            <div class="panel insights-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <h3>
+                            Customer Insights
+                        </h3>
+
+                        <p>
+                            Customer behavior and retention overview
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="insights-grid">
+
+
+                    <div class="insight-item">
+
+                        <div class="insight-icon">
+                            <i class="bi bi-person-plus"></i>
+                        </div>
+
+                        <div>
+
+                            <span>
+                                New Customers
+                            </span>
+
+                            <strong>
+                                184
+                            </strong>
+
+                            <small>
+                                +16.4% this month
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="insight-item">
+
+                        <div class="insight-icon">
+                            <i class="bi bi-arrow-repeat"></i>
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Returning Customers
+                            </span>
+
+                            <strong>
+                                708
+                            </strong>
+
+                            <small>
+                                79.4% retention rate
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="insight-item">
+
+                        <div class="insight-icon">
+                            <i class="bi bi-star"></i>
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Customer Rating
+                            </span>
+
+                            <strong>
+                                4.8 / 5
+                            </strong>
+
+                            <small>
+                                From 1,182 reviews
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="insight-item">
+
+                        <div class="insight-icon">
+                            <i class="bi bi-clock-history"></i>
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Avg. Visit Frequency
+                            </span>
+
+                            <strong>
+                                24 days
+                            </strong>
+
+                            <small>
+                                Customer return cycle
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <footer>
+
+            <span>
+                © 2026 Barber Pro. All rights reserved.
+            </span>
+
+            <span>
+                Made for modern barbershops.
+            </span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+
+<script src="js/app.js"></script>
+<script src="js/reports.js"></script>
+
+</body>
+</html>

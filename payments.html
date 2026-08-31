@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Barber Pro | Payments</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <i class="bi bi-scissors"></i>
+            </div>
+
+            <div>
+                <h2>BARBER</h2>
+                <span>PRO</span>
+            </div>
+
+        </div>
+
+
+        <nav class="navigation">
+
+            <p class="nav-title">MAIN MENU</p>
+
+            <a href="index.html" class="nav-link">
+                <i class="bi bi-grid-1x2-fill"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="customers.html" class="nav-link">
+                <i class="bi bi-people"></i>
+                <span>Customers</span>
+            </a>
+
+            <a href="barbers.html" class="nav-link">
+                <i class="bi bi-person-badge"></i>
+                <span>Barbers</span>
+            </a>
+
+            <a href="appointments.html" class="nav-link">
+                <i class="bi bi-calendar3"></i>
+                <span>Appointments</span>
+            </a>
+
+
+            <p class="nav-title">MANAGEMENT</p>
+
+            <a href="services.html" class="nav-link">
+                <i class="bi bi-scissors"></i>
+                <span>Services</span>
+            </a>
+
+            <a href="payments.html" class="nav-link active">
+                <i class="bi bi-credit-card"></i>
+                <span>Payments</span>
+            </a>
+
+            <a href="reports.html" class="nav-link">
+                <i class="bi bi-bar-chart"></i>
+                <span>Reports</span>
+            </a>
+
+
+            <p class="nav-title">SYSTEM</p>
+
+            <a href="settings.html" class="nav-link">
+                <i class="bi bi-gear"></i>
+                <span>Settings</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="upgrade-card">
+
+                <i class="bi bi-stars"></i>
+
+                <h4>BARBER PRO</h4>
+
+                <p>Premium management tools.</p>
+
+                <button>Explore</button>
+
+            </div>
+
+
+            <div class="sidebar-user">
+
+                <div class="avatar">AR</div>
+
+                <div>
+                    <strong>Admin</strong>
+                    <small>Administrator</small>
+                </div>
+
+                <i class="bi bi-three-dots"></i>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- MAIN -->
+
+    <main class="main-content">
+
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="bi bi-list"></i>
+            </button>
+
+
+            <div class="search-box">
+
+                <i class="bi bi-search"></i>
+
+                <input
+                    type="text"
+                    id="paymentSearch"
+                    placeholder="Search payments..."
+                >
+
+                <span>⌘ K</span>
+
+            </div>
+
+
+            <div class="topbar-right">
+
+                <button class="icon-btn">
+                    <i class="bi bi-moon"></i>
+                </button>
+
+                <button class="icon-btn notification">
+
+                    <i class="bi bi-bell"></i>
+
+                    <span></span>
+
+                </button>
+
+
+                <div class="profile">
+
+                    <div class="avatar">AR</div>
+
+                    <div class="profile-info">
+
+                        <strong>Admin</strong>
+                        <small>Manager</small>
+
+                    </div>
+
+                    <i class="bi bi-chevron-down"></i>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- PAYMENT CONTENT -->
+
+        <section class="dashboard">
+
+
+            <div class="page-heading">
+
+                <div>
+
+                    <p class="eyebrow">
+                        PAYMENT MANAGEMENT
+                    </p>
+
+                    <h1>Payments</h1>
+
+                    <p class="welcome-text">
+                        Track transactions, revenue and payment activity.
+                    </p>
+
+                </div>
+
+
+                <button
+                    class="primary-btn"
+                    id="recordPaymentBtn"
+                >
+
+                    <i class="bi bi-plus-lg"></i>
+
+                    Record Payment
+
+                </button>
+
+            </div>
+
+
+
+            <!-- STATS -->
+
+            <div class="stats-grid">
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon">
+                            <i class="bi bi-currency-rupee"></i>
+                        </div>
+
+                        <span class="growth positive">
+                            +15.8%
+                        </span>
+
+                    </div>
+
+                    <p>Today's Revenue</p>
+
+                    <h2>₹18,500</h2>
+
+                    <span class="stat-footer">
+                        Compared to yesterday
+                    </span>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon">
+                            <i class="bi bi-wallet2"></i>
+                        </div>
+
+                        <span class="growth positive">
+                            +12.4%
+                        </span>
+
+                    </div>
+
+                    <p>This Month</p>
+
+                    <h2>₹3.84L</h2>
+
+                    <span class="stat-footer">
+                        Total collected this month
+                    </span>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon">
+                            <i class="bi bi-check-circle"></i>
+                        </div>
+
+                        <span class="growth positive">
+                            96.8%
+                        </span>
+
+                    </div>
+
+                    <p>Successful Payments</p>
+
+                    <h2>1,182</h2>
+
+                    <span class="stat-footer">
+                        Successfully completed
+                    </span>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div class="stat-icon">
+                            <i class="bi bi-arrow-return-left"></i>
+                        </div>
+
+                        <span class="growth neutral">
+                            08
+                        </span>
+
+                    </div>
+
+                    <p>Refunds</p>
+
+                    <h2>₹4,250</h2>
+
+                    <span class="stat-footer">
+                        Refunds this month
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PAYMENT SUMMARY -->
+
+            <div class="payment-summary-grid">
+
+
+                <div class="panel">
+
+                    <div class="panel-header">
+
+                        <div>
+
+                            <h3>
+                                Payment Methods
+                            </h3>
+
+                            <p>
+                                Today's transaction breakdown
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="payment-method-list">
+
+
+                        <div class="payment-method">
+
+                            <div class="payment-method-icon">
+                                <i class="bi bi-cash"></i>
+                            </div>
+
+                            <div class="payment-method-info">
+
+                                <strong>
+                                    Cash
+                                </strong>
+
+                                <span>
+                                    42 transactions
+                                </span>
+
+                            </div>
+
+                            <div class="payment-method-value">
+
+                                <strong>
+                                    ₹8,450
+                                </strong>
+
+                                <span>
+                                    45.7%
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="payment-method">
+
+                            <div class="payment-method-icon">
+                                <i class="bi bi-phone"></i>
+                            </div>
+
+                            <div class="payment-method-info">
+
+                                <strong>
+                                    UPI
+                                </strong>
+
+                                <span>
+                                    38 transactions
+                                </span>
+
+                            </div>
+
+                            <div class="payment-method-value">
+
+                                <strong>
+                                    ₹6,250
+                                </strong>
+
+                                <span>
+                                    33.8%
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="payment-method">
+
+                            <div class="payment-method-icon">
+                                <i class="bi bi-credit-card"></i>
+                            </div>
+
+                            <div class="payment-method-info">
+
+                                <strong>
+                                    Card
+                                </strong>
+
+                                <span>
+                                    18 transactions
+                                </span>
+
+                            </div>
+
+                            <div class="payment-method-value">
+
+                                <strong>
+                                    ₹3,800
+                                </strong>
+
+                                <span>
+                                    20.5%
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- QUICK REVENUE -->
+
+                <div class="panel">
+
+                    <div class="panel-header">
+
+                        <div>
+
+                            <h3>
+                                Revenue Target
+                            </h3>
+
+                            <p>
+                                August 2026
+                            </p>
+
+                        </div>
+
+                        <span class="growth positive">
+                            82%
+                        </span>
+
+                    </div>
+
+
+                    <div class="target-value">
+
+                        <strong>
+                            ₹3,84,650
+                        </strong>
+
+                        <span>
+                            of ₹4,70,000
+                        </span>
+
+                    </div>
+
+
+                    <div class="progress-bar">
+
+                        <span></span>
+
+                    </div>
+
+
+                    <div class="target-footer">
+
+                        <span>
+                            ₹85,350 remaining
+                        </span>
+
+                        <span>
+                            9 days left
+                        </span>
+
+                    </div>
+
+
+                    <div class="mini-revenue">
+
+                        <div>
+                            <span>Avg. Daily</span>
+                            <strong>₹17,483</strong>
+                        </div>
+
+                        <div>
+                            <span>Avg. Ticket</span>
+                            <strong>₹520</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- TRANSACTIONS -->
+
+            <div class="panel payment-table-panel">
+
+
+                <div class="panel-header customer-toolbar">
+
+                    <div>
+
+                        <h3>
+                            Recent Transactions
+                        </h3>
+
+                        <p>
+                            Latest payment activity
+                        </p>
+
+                    </div>
+
+
+                    <div class="table-actions">
+
+                        <select id="paymentFilter">
+
+                            <option value="all">
+                                All Payments
+                            </option>
+
+                            <option value="cash">
+                                Cash
+                            </option>
+
+                            <option value="upi">
+                                UPI
+                            </option>
+
+                            <option value="card">
+                                Card
+                            </option>
+
+                        </select>
+
+
+                        <button class="outline-btn">
+
+                            <i class="bi bi-download"></i>
+
+                            Export
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="table-wrapper">
+
+                    <table class="data-table">
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Transaction</th>
+                                <th>Customer</th>
+                                <th>Service</th>
+                                <th>Method</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="paymentTable">
+
+
+                            <tr data-method="upi">
+
+                                <td>
+
+                                    <span class="transaction-id">
+                                        #TXN-82941
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <div class="table-person">
+
+                                        <div class="person-avatar">
+                                            RK
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Rahul Kumar
+                                            </strong>
+
+                                            <span>
+                                                Customer
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>
+                                    Haircut + Beard
+                                </td>
+
+                                <td>
+
+                                    <span class="payment-method-badge">
+                                        <i class="bi bi-phone"></i>
+                                        UPI
+                                    </span>
+
+                                </td>
+
+                                <td>
+                                    Aug 31, 09:45 AM
+                                </td>
+
+                                <td>
+                                    <strong class="amount">
+                                        ₹550
+                                    </strong>
+                                </td>
+
+                                <td>
+
+                                    <span class="status-badge paid">
+                                        Paid
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <tr data-method="cash">
+
+                                <td>
+
+                                    <span class="transaction-id">
+                                        #TXN-82940
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <div class="table-person">
+
+                                        <div class="person-avatar">
+                                            AS
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Arjun Singh
+                                            </strong>
+
+                                            <span>
+                                                Customer
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>
+                                    Premium Haircut
+                                </td>
+
+                                <td>
+
+                                    <span class="payment-method-badge">
+                                        <i class="bi bi-cash"></i>
+                                        Cash
+                                    </span>
+
+                                </td>
+
+                                <td>
+                                    Aug 31, 09:20 AM
+                                </td>
+
+                                <td>
+                                    <strong class="amount">
+                                        ₹750
+                                    </strong>
+                                </td>
+
+                                <td>
+
+                                    <span class="status-badge paid">
+                                        Paid
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <tr data-method="card">
+
+                                <td>
+
+                                    <span class="transaction-id">
+                                        #TXN-82939
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <div class="table-person">
+
+                                        <div class="person-avatar">
+                                            KM
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Karthik M.
+                                            </strong>
+
+                                            <span>
+                                                Customer
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>
+                                    Hair Styling
+                                </td>
+
+                                <td>
+
+                                    <span class="payment-method-badge">
+                                        <i class="bi bi-credit-card"></i>
+                                        Card
+                                    </span>
+
+                                </td>
+
+                                <td>
+                                    Aug 30, 06:42 PM
+                                </td>
+
+                                <td>
+                                    <strong class="amount">
+                                        ₹650
+                                    </strong>
+                                </td>
+
+                                <td>
+
+                                    <span class="status-badge paid">
+                                        Paid
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <tr data-method="upi">
+
+                                <td>
+
+                                    <span class="transaction-id">
+                                        #TXN-82938
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <div class="table-person">
+
+                                        <div class="person-avatar">
+                                            VN
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Vijay Nair
+                                            </strong>
+
+                                            <span>
+                                                Customer
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>
+                                    Beard Trim
+                                </td>
+
+                                <td>
+
+                                    <span class="payment-method-badge">
+                                        <i class="bi bi-phone"></i>
+                                        UPI
+                                    </span>
+
+                                </td>
+
+                                <td>
+                                    Aug 30, 05:18 PM
+                                </td>
+
+                                <td>
+                                    <strong class="amount">
+                                        ₹250
+                                    </strong>
+                                </td>
+
+                                <td>
+
+                                    <span class="status-badge paid">
+                                        Paid
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <tr data-method="cash">
+
+                                <td>
+
+                                    <span class="transaction-id">
+                                        #TXN-82937
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <div class="table-person">
+
+                                        <div class="person-avatar">
+                                            SR
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Sanjay Raj
+                                            </strong>
+
+                                            <span>
+                                                Customer
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>
+                                    Classic Haircut
+                                </td>
+
+                                <td>
+
+                                    <span class="payment-method-badge">
+                                        <i class="bi bi-cash"></i>
+                                        Cash
+                                    </span>
+
+                                </td>
+
+                                <td>
+                                    Aug 30, 04:55 PM
+                                </td>
+
+                                <td>
+                                    <strong class="amount">
+                                        ₹350
+                                    </strong>
+                                </td>
+
+                                <td>
+
+                                    <span class="status-badge pending">
+                                        Pending
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <div class="table-footer">
+
+                    <span>
+                        Showing 5 of 1,182 transactions
+                    </span>
+
+
+                    <div class="pagination">
+
+                        <button disabled>
+                            <i class="bi bi-chevron-left"></i>
+                        </button>
+
+                        <button class="active">
+                            1
+                        </button>
+
+                        <button>
+                            2
+                        </button>
+
+                        <button>
+                            3
+                        </button>
+
+                        <span>...</span>
+
+                        <button>
+                            237
+                        </button>
+
+                        <button>
+                            <i class="bi bi-chevron-right"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <footer>
+
+            <span>
+                © 2026 Barber Pro. All rights reserved.
+            </span>
+
+            <span>
+                Made for modern barbershops.
+            </span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+
+<!-- RECORD PAYMENT MODAL -->
+
+<div
+    class="modal-overlay"
+    id="paymentModal"
+>
+
+    <div class="modal">
+
+
+        <div class="modal-header">
+
+            <div>
+
+                <p class="eyebrow">
+                    PAYMENT MANAGEMENT
+                </p>
+
+                <h2>
+                    Record Payment
+                </h2>
+
+            </div>
+
+
+            <button
+                class="modal-close"
+                id="closePaymentModal"
+            >
+
+                <i class="bi bi-x-lg"></i>
+
+            </button>
+
+        </div>
+
+
+
+        <form id="paymentForm">
+
+
+            <div class="form-grid">
+
+
+                <div class="form-group">
+
+                    <label>
+                        Customer Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="paymentCustomer"
+                        placeholder="Enter customer name"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label>
+                        Amount
+                    </label>
+
+                    <input
+                        type="number"
+                        id="paymentAmount"
+                        placeholder="₹ 500"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label>
+                        Service
+                    </label>
+
+                    <select id="paymentService">
+
+                        <option>
+                            Classic Haircut
+                        </option>
+
+                        <option>
+                            Haircut + Beard
+                        </option>
+
+                        <option>
+                            Premium Styling
+                        </option>
+
+                        <option>
+                            Beard Trim
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label>
+                        Payment Method
+                    </label>
+
+                    <select id="paymentMethod">
+
+                        <option value="cash">
+                            Cash
+                        </option>
+
+                        <option value="upi">
+                            UPI
+                        </option>
+
+                        <option value="card">
+                            Card
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="modal-actions">
+
+                <button
+                    type="button"
+                    class="outline-btn"
+                    id="cancelPayment"
+                >
+                    Cancel
+                </button>
+
+
+                <button
+                    type="submit"
+                    class="primary-btn"
+                >
+
+                    <i class="bi bi-check-lg"></i>
+
+                    Record Payment
+
+                </button>
+
+            </div>
+
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+<script src="js/app.js"></script>
+<script src="js/payments.js"></script>
+
+</body>
+</html>
